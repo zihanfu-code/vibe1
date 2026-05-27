@@ -1,0 +1,16 @@
+{
+  "question": "产品 A 多少钱？",
+  "rounds": [
+    {
+      "round": 1,
+      "thought": "知道了",
+      "action": null,
+      "action_input": null,
+      "observation": null,
+      "final_answer": "产品 A ¥999/年"
+    }
+  ],
+  "final_answer": "产品 A ¥999/年",
+  "total_rounds": 1,
+  "status": "success"
+}

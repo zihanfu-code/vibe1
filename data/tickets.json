@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TKT-001",
+    "text": "我的订单 #8823 已经三天没发货了，什么时候能到？",
+    "channel": "在线客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-002",
+    "text": "收到的手机屏幕有裂痕，我要申请退货退款，怎么操作？",
+    "channel": "电话客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-003",
+    "text": "密码忘了，重置密码的邮件一直收不到，能不能帮我看看？",
+    "channel": "在线客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-004",
+    "text": "请问这款蓝牙耳机支持 aptX 解码吗？续航大概多久？",
+    "channel": "邮件",
+    "priority": null
+  },
+  {
+    "id": "TKT-005",
+    "text": "你们客服的态度太差了！等了二十分钟才接进去，上来就挂我电话，我要投诉！",
+    "channel": "电话客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-006",
+    "text": "物流显示订单 #9102 已经签收了，但我根本没收到货，麻烦查一下",
+    "channel": "在线客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-007",
+    "text": "买的羽绒服尺码不合适，想换成 M 码，换货流程要走多久？",
+    "channel": "在线客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-008",
+    "text": "登录时一直提示验证码错误，我已经输入十几次了，账号要被锁了怎么办",
+    "channel": "App",
+    "priority": null
+  },
+  {
+    "id": "TKT-009",
+    "text": "这个空气炸锅和你们店铺里另一款 XX-200 有什么区别？哪个更适合三口之家用？",
+    "channel": "在线客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-010",
+    "text": "订单 #7754 都签收一周了，自动确认收货马上到了，但我还没拆包，能延长收货吗？",
+    "channel": "App",
+    "priority": null
+  },
+  {
+    "id": "TKT-011",
+    "text": "我在你们平台买了假货！要求假一赔三，不然我就去 12315 举报",
+    "channel": "电话客服",
+    "priority": null
+  },
+  {
+    "id": "",
+    "text": "订单号丢失了，但我需要查一下物流状态",
+    "channel": "在线客服",
+    "priority": null
+  },
+  {
+    "id": "TKT-013",
+    "text": "退款",
+    "channel": "App",
+    "priority": null
+  },
+  {
+    "id": "TKT-014",
+    "text": null,
+    "channel": "邮件",
+    "priority": null
+  },
+  {
+    "id": "TKT-015",
+    "text": "请问你们支持企业批量采购吗？我们需要定制 200 套礼盒装，能否给一个报价？",
+    "channel": "邮件",
+    "priority": null
+  }
+]
